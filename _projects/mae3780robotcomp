@@ -1,0 +1,10 @@
+---
+layout: project
+title: Robot Cube-Collector
+description: Mechatronics Final Project
+technologies: [C (AVR), Arduino, L293D H-bridge motor control, CAD (3D-printed parts), circuit design, iterative hardware prototyping]
+image: /assets/images/faafo.png
+---
+FAAFO is an autonomous two-wheeled robot designed and built for a competitive block-collecting challenge as part of Cornell's MAE 3780 course. The robot was programmed in C using direct AVR register manipulation on an Arduino, with a fully hardcoded competition path optimized for speed and reliability.
+The robot's strategy centered on quickly reaching the center of the board, sweeping blocks along the boundary, and retreating to a protected corner to avoid interference from opposing robots. Key hardware features included custom 3D-printed wheel extensions to increase diameter and create an enclosed storage compartment beneath the chassis, cardboard arms mounted on loose hinges to passively sweep blocks upon forward motion, and a cardboard cage underneath to prevent cube interference with the drivetrain.
+Motor control was achieved using an L293D dual H-bridge IC driven by four Arduino digital output pins. The robot reached the quarter finals in competition, consistently collecting a high number of blocks across matches.
