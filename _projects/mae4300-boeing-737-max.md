@@ -5,11 +5,9 @@ description: MAE 4300 Engineers and Society Portfolio Project
 technologies: [Luegenbiehl ten-step case analysis, ASME Code of Ethics, Stakeholder analysis, Accident and regulatory reports]
 image: /assets/images/mae4300-737max.png
 ---
-*MAE 4300: Engineers and Society, Cornell University, Fall 2026. Portfolio project.*
+## Background
 
 The Boeing 737 MAX crashes were not caused by one bad sensor or one bad line of code. They were caused by a chain of decisions in which the people who understood the risks did not have the power to stop them, the people who carried the risk were never told about it, and an early warning was treated as something to manage rather than something to act on. This essay uses the ten-step case-study framework from Luegenbiehl and Clancy's *Global Engineering Ethics* to work through that chain and to answer three "should" questions about what engineers, Boeing and the FAA ought to have done.
-
-## Background
 
 In December 2010 Airbus launched the A320neo, a re-engined version of its best-selling narrowbody that promised large fuel savings. Boeing answered in August 2011 with the 737 MAX rather than a clean-sheet design. The MAX's main selling point was continuity: airlines could add it to their fleets and move pilots over from the 737NG with minimal additional training, and no simulator time.
 
@@ -21,7 +19,7 @@ The easiest way to describe the 737 MAX crisis is as a "software failure." Over 
 
 I should also name my own positionality, a Week 2 concept. I am a mechanical engineering student whose research is in biomechanics, and I lead a subteam designing a prosthetic socket. Most of my work involves building models of how a human body will respond to a device. That made one part of this case stand out to me more than any other: Boeing's entire safety argument rested on a model of how fast a human pilot would react, and nobody tested whether that model held up under realistic conditions.
 
-## Ethical issues and scope (Steps 1 and 2)
+## Ethical issues identified, scope of my ethical analysis, and corresponding evidence
 
 In Week 7 I started with ten ethical questions. Some were about the 737 MAX directly, and some were about engineering problems with the same structure elsewhere:
 
@@ -46,11 +44,9 @@ Completeness is better than superficiality, so I narrowed these to three. Each o
 
 I set aside the other seven questions not because they are unimportant but because they are either outside the case (Questions 4, 6 and 10) or are specific instances of the three above. Cutting validation redundancy (Question 1) is part of Issue B, and the "safe enough" threshold (Question 8) is part of Issue C.
 
-## Evidence: facts and reasonable assumptions (Steps 3 and 4)
+Week 3 taught us to separate description from interpretation, and Week 6 warned against assuming motives or causal links without evidence. So I sort the evidence for these three issues into documented facts, grouped by Luegenbiehl's three categories. Missing facts and the assumptions I make about them are in the next section.
 
-Week 3 taught us to separate description from interpretation, and Week 6 warned against assuming motives or causal links without evidence. So I sort the evidence into documented facts, grouped by Luegenbiehl's three categories, and then reasonable assumptions, labeled as such.
-
-### Material facts
+### Evidence: material facts
 
 - **Single-sensor dependency.** MCAS took input from one AOA sensor. On Lion Air 610 the flight data recorder showed a large disagreement between the left and right AOA sensors for the entire flight, and MCAS acted on the faulty one (NTSB, *Safety Recommendation Report ASR-19-01*, 2019).
 - **Repeated activation.** On Lion Air 610, automatic nose-down stabilizer trim inputs occurred more than 20 times. The crew countered each one with electric trim until the last few, which were not fully countered (NTSB, 2019).
@@ -58,7 +54,7 @@ Week 3 taught us to separate description from interpretation, and Week 6 warned 
 - **Broken alert.** In August 2017 Boeing discovered that the AOA DISAGREE alert worked only on aircraft that had bought an optional AOA indicator. Most crews therefore had no warning that their sensors disagreed (DOT OIG, 2021, p. 24).
 - **Multiple simultaneous alerts.** An erroneous AOA reading also triggers stick shaker, airspeed and altitude disagreement alerts at the same moment. Boeing's safety assessment did not account for how this flood of alerts would affect pilot response (NTSB, 2019).
 
-### Facts regarding individuals
+### Evidence: facts regarding individuals
 
 - **The four-second assumption.** Boeing's hazard assessment assumed pilots would recognize and respond to uncommanded stabilizer movement within about four seconds (NTSB, 2019).
 - **The ten-second test.** In a 2012 simulator session, a Boeing test pilot took more than 10 seconds to diagnose and respond to an uncommanded MCAS activation and found the condition "catastrophic." Boeing employees acting as FAA authorized representatives knew about this result (U.S. House Committee on Transportation and Infrastructure, *Final Committee Report: The Design, Development & Certification of the Boeing 737 MAX*, 2020).
@@ -66,13 +62,15 @@ Week 3 taught us to separate description from interpretation, and Week 6 warned 
 - **The chief technical pilot.** In 2016 messages, Boeing's chief technical pilot Mark Forkner described MCAS behaving aggressively in the simulator and wrote that he had "basically lied to the regulators (unknowingly)" (House Committee, 2020).
 - **Boeing's own Lion Air response.** After Lion Air 610, Boeing issued an operations bulletin and the FAA issued an emergency airworthiness directive on November 7, 2018, pointing pilots to the existing runaway-stabilizer procedure (House Committee, 2020).
 
-### Organizational facts
+### Evidence: organizational facts
 
 - **Derivative certification.** The FAA certified the MAX as an amended version of the 737-800 type certificate, focusing review on the areas that had changed. That framework favored reviewing individual changes over aircraft-level interactions (DOT OIG, 2021, pp. 5–7, 10–14).
 - **Delegation.** Through the Organization Designation Authorization (ODA), Boeing employees performed certification work on the FAA's behalf, including on systems like MCAS (DOT OIG, 2021).
 - **The training incentive.** Under a 2011 contract, Boeing would have owed Southwest Airlines $1 million per aircraft if MAX pilots needed simulator training (House Committee, 2020).
 - **The TARAM analysis.** On December 3, 2018, the FAA's own risk analysis projected that without a fix, MCAS could cause about 15 fatal crashes over the life of the fleet. The FAA let the MAX keep flying while Boeing developed a software update (House Committee hearing, December 11, 2019).
 - **The alerting regulation.** 14 CFR §25.1322 requires flight-crew alerts to give crews the information needed to identify non-normal conditions and determine the right action. The alerts must be readily detectable and intelligible under all foreseeable operating conditions, including when multiple alerts are provided.
+
+## Assumptions and definition clarification (value-laden terminology)
 
 ### Missing facts and reasonable assumptions
 
@@ -83,7 +81,7 @@ Facts will always be missing. The ones that matter most here, and what I think c
 - **Missing fact:** the documented reasons for leaving MCAS out of pilot materials. **Assumption:** pilots were left uninformed at least in part because disclosure risked triggering simulator training requirements. The Southwest contract shows what that would have cost.
 - **Missing fact:** what pilots were told about earlier system issues on the same aircraft model. **Assumption:** information was not shared across airlines quickly enough to change crew behavior before Ethiopian 302.
 
-## Clarifying value-laden terms (Step 5)
+### Definition clarification
 
 Before judging what happened, I need to say what I mean by the words I am judging it with. Everyone involved would agree that the MAX should be "safe" and that Boeing should act "justly." They disagreed about what those words required. In Week 2 we saw that Boeing's "technological truths" (14–20% fuel savings, lower maintenance costs) were negotiated outcomes that different stakeholders read differently. The same is true of ethical vocabulary.
 
@@ -99,7 +97,7 @@ The definitions change the verdict. If "safe" means "compliant," then the 2016 e
 
 For the rest of this essay I use the second set of definitions. Week 5's lesson about compliance versus performance is the reason: the Grenfell Tower fire showed that a system built from individually compliant components can still fail catastrophically when the components interact. Compliance is the legal floor. It is not the definition of safety.
 
-## Ethical analysis and resolution (Steps 6–8)
+## Ethical analysis based on narrowed scope, evidence, and assumptions/definitions
 
 For each issue I refine the question so it names who had decision-making authority and what they knew at the time. Then I identify the stakeholders, the relevant ASME canons, where those canons conflict, and which should take precedence. The canons I rely on most are:
 
@@ -145,13 +143,15 @@ For each issue I refine the question so it names who had decision-making authori
 
 **Resolution.** Yes. Boeing should have disclosed the inoperative alert to the FAA and every operator as soon as it learned of it in 2017, and certainly immediately after Lion Air. The FAA should have grounded the aircraft, or at minimum required a fix and specific crew training on an urgent timeline, once its own analysis projected more fatal crashes. The emergency directive pointing pilots back to an existing procedure was not enough, because the procedure assumed exactly the fast recognition that Issue B shows was never validated.
 
-### Reviewing the process (Step 7)
+### Reviewing the process
 
 Going back over the first steps, the three issues turn out to be one failure seen from three angles. Issue A explains why Issue B's test was never run: the people who could have demanded it lacked authority, and the incentive (no simulator training) pointed the other way. Issue B explains why Issue C mattered so much: once the human-performance assumption failed, the only remaining safeguard was information reaching pilots, and that information was withheld. This is the incentive → decision → impact chain from Week 6. In the carbon-emissions game, rules made individually rational choices produce bad outcomes for the system. Here, each decision was defensible inside its own box and catastrophic in combination.
 
-## Practical constraints (Step 9)
+## Constraints and solutions for addressing the issues
 
 The resolutions above describe the ideal. Real engineers work under constraints that limit what any individual can do, and some of those constraints partly excuse them. Being honest about the constraints keeps the analysis from turning into hindsight blame, and it also shows where prevention has to happen.
+
+### Constraints
 
 **Organizational pressure and job security.** The MAX program put schedule and cost ahead of almost everything else. For an individual engineer, refusing to sign off on MCAS, or insisting on a test that could trigger simulator training, could have been a career-ending decision. This constraint most directly excuses individuals in Issue A, though it does not excuse the managers who created the pressure.
 
@@ -165,24 +165,24 @@ The resolutions above describe the ideal. Real engineers work under constraints 
 
 These constraints explain the failures, but they excuse less than they seem to. Most of them were not facts of nature. They were created by Boeing's management and by the structure of FAA delegation. That is why the most important prevention measures are organizational and systemic, not individual.
 
-## Preventing the problem (Step 10)
+### Solutions
 
 Each prevention measure below is matched to the constraint it removes. A measure that does not remove a constraint is just a slogan.
 
-### Individual level
+### Solutions at the individual level
 
 - **Ethics training aimed at the real conflict.** Engineers need training that focuses specifically on conflicts between employer loyalty and public safety, including how to escalate, document and, if necessary, refuse. This addresses job-security pressure by making the correct action a practiced procedure rather than an improvised act of courage.
 - **Validating human-performance assumptions.** Any engineer whose safety case depends on how a person will react should treat that reaction as a hypothesis to test, not a constant to plug in. This would have directly prevented Issue B.
 - **Documentation and professional networks.** A written record of concerns, plus connections to professional societies outside the company, gives engineers support when internal channels fail. This addresses professional isolation and the hierarchical culture.
 
-### Organizational level
+### Solutions at the organizational level
 
 - **Independent safety authority.** Boeing needed a safety review board that did not report through program management and had the authority to stop certification. This removes the power imbalance at the center of Issue A.
 - **System-level information flow.** Any change to a safety-critical function, such as the 2016 MCAS expansion, should automatically trigger re-review of every assessment that depends on it. This breaks the information silos.
 - **Whistleblower protection that works.** Protections must be strong enough that raising a safety concern is not a career risk. This addresses job security directly.
 - **Disclosure by default.** Safety-critical information, such as an inoperative alert, should go to regulators and operators on a fixed, short timeline. Commercial considerations should not have the power to delay it. This would have prevented the 2017 non-disclosure in Issue C.
 
-### Systemic level
+### Solutions at the systemic level
 
 - **Reformed delegation.** Delegation itself is not the problem, because the FAA cannot certify everything alone. The problem is a delegated representative who answers to the manufacturer's management. Congress moved in this direction with the Aircraft Certification, Safety, and Accountability Act in December 2020, which strengthened FAA oversight of ODA personnel. This addresses regulatory ambiguity.
 - **Whole-aircraft certification for derivatives.** Week 5's "regulation fit for complexity" argued that regulators must move from controlling components to understanding system interactions. A derivative that adds automation affecting flight control should be assessed as a whole aircraft, not as a set of isolated changes.
@@ -198,20 +198,3 @@ Week 14's reading on the engineering method helped me see this clearly. Hammack 
 The case also shows that safety and public trust are linked. Week 12 showed that public opposition to engineering projects usually comes from a lack of trust and misaligned values, not ignorance, and that more facts alone do not fix it. When the MAX returned to service in late 2020, it had a redesigned MCAS that compares both AOA sensors, activates only once per event and has limited authority, and pilots now receive simulator training. The technical fix was a hard problem and took about 20 months. Rebuilding the trust of passengers, pilots and foreign regulators is a messy problem with no equivalent deadline, and the 2024 Alaska Airlines door-plug blowout showed how fragile it remains.
 
 In May 2027 I plan to take the Obligation of the Engineer, a ceremony that traces back to the Quebec Bridge collapses of 1907 and 1916. The ring is worn on the working hand as a reminder that engineering decisions carry lives. What this case taught me is that the obligation has two parts. The first is personal: to test my own assumptions, especially about how people will respond to what I design, and to speak up when something is wrong. The second is collective: to help build organizations where speaking up is the expected path rather than the brave one. The 346 people who died on Lion Air 610 and Ethiopian 302 were failed on both counts.
-
-## References
-
-- ASME. *Code of Ethics of Engineers*: Fundamental Principles and Fundamental Canons.
-- Code of Federal Regulations, Title 14, §25.1322: Flightcrew alerting.
-- Ewen, S. (2023). *Before Grenfell: Fire, Safety and Deregulation in Twentieth-Century Britain.*
-- FlightGlobal (2019). [FAA 2018 analysis warned of 15 fatal MAX crashes months before second accident](https://www.flightglobal.com/news/faa-2018-analysis-warned-of-15-fatal-max-crashes-months-before-second-accident/135747.article).
-- Hammack, B. (2023). *The Things We Make: The Unknown History of Invention from Cathedrals to Soda Cans.*
-- Huang, C., et al. (2022). An overview of artificial intelligence ethics. *IEEE Transactions on Artificial Intelligence.*
-- Luegenbiehl, H., and Clancy, R. (2017). *Global Engineering Ethics.* Butterworth-Heinemann.
-- Madhavan, G. (2024). *Wicked Problems: How to Engineer a Better World.* W. W. Norton & Company.
-- National Transportation Safety Board (September 19, 2019). *Safety Recommendation Report ASR-19-01: Assumptions Used in the Safety Assessment Process and the Effects of Multiple Alerts and Indications on Pilot Performance.*
-- Rand, J., et al. (2025). More power to them. *Frontiers in Sustainable Energy Policy.*
-- U.S. Department of Transportation, Office of Inspector General (February 23, 2021). *Weaknesses in FAA's Certification and Delegation Processes Hindered Its Oversight of the 737 MAX 8.*
-- U.S. House Committee on Transportation and Infrastructure (September 2020). [*Final Committee Report: The Design, Development & Certification of the Boeing 737 MAX*](https://democrats-transportation.house.gov/imo/media/doc/final_boeing_737_max_report.pdf).
-- Yates, J., and Murphy, C. N. (2019). *Engineering Rules: Global Standard Setting since 1880.*
-- MAE 4300 lecture materials, Weeks 1–14, Fall 2026, and my Week 7–9 activity worksheets.
